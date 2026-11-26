@@ -1,4 +1,3 @@
-// Obrazovka Registrácia (Figma: Registrácia, Registrácia · Chyby formulára)
 import { Link, router } from 'expo-router';
 import { useState } from 'react';
 import { Pressable, StyleSheet, View } from 'react-native';
@@ -29,13 +28,11 @@ export default function RegisterScreen() {
   const [loading, setLoading] = useState(false);
 
   async function handleSubmit() {
-    // 1. skontrolujeme formulár – pri chybe nič neposielame
     const formErrors = validateRegistration(name, email, password, consent);
     setErrors(formErrors);
     setServerError('');
     if (Object.keys(formErrors).length > 0) return;
 
-    // 2. vytvoríme účet; z mena vytvorí trigger v databáze riadok v tabuľke profiles
     setLoading(true);
     const { error } = await supabase.auth.signUp({
       email: email.trim(),
@@ -49,7 +46,6 @@ export default function RegisterScreen() {
       return;
     }
 
-    // 3. potvrdenie e-mailu je vypnuté, takže používateľ je hneď prihlásený
     router.replace('/');
   }
 

@@ -1,4 +1,3 @@
-// Ikony zo súborov SVG (stiahnuté z Figmy). tintColor ich prefarbí podľa témy.
 import { Image } from 'expo-image';
 
 const icons = {

@@ -1,5 +1,3 @@
-// Dočasná úvodná obrazovka – neskôr ju nahradí "Úvodná stránka" z Figmy.
-// Zatiaľ slúži na overenie registrácie: ukáže, kto je prihlásený, a umožní odhlásenie.
 import type { Session } from '@supabase/supabase-js';
 import { Link } from 'expo-router';
 import { useEffect, useState } from 'react';
@@ -12,14 +10,13 @@ import { supabase } from '@/lib/supabase';
 import { useTheme } from '@/theme/ThemeProvider';
 
 export default function IndexScreen() {
-  const { colors } = useTheme(); // farby podľa aktuálneho režimu (svetlý/tmavý)
+  const { colors } = useTheme();
   const [session, setSession] = useState<Session | null>(null);
 
   useEffect(() => {
-    // Aktuálne prihlásenie (ak existuje) + odber zmien (prihlásenie/odhlásenie)
     supabase.auth.getSession().then(({ data }) => setSession(data.session));
     const { data } = supabase.auth.onAuthStateChange((_event, newSession) => setSession(newSession));
-    return () => data.subscription.unsubscribe(); // pri odchode z obrazovky odber zrušíme
+    return () => data.subscription.unsubscribe();
   }, []);
 
   const displayName = session?.user.user_metadata?.display_name as string | undefined;

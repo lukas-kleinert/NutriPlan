@@ -1,7 +1,4 @@
-// Kontrola formulárov. Vráti objekt s chybami – ak je prázdny, formulár je v poriadku.
-// Texty chýb sú z Figmy (Registrácia · Chyby formulára).
-
-const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/; // niečo@niečo.niečo, bez medzier
+const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 export type FormErrors = {
   name?: string;
@@ -29,7 +26,6 @@ export function validateRegistration(name: string, email: string, password: stri
   return errors;
 }
 
-// Pri prihlásení dĺžku hesla nekontrolujeme – či je správne, povie server.
 export function validateLogin(email: string, password: string) {
   const errors: FormErrors = {};
 

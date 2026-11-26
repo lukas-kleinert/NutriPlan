@@ -1,4 +1,3 @@
-// Vstupné pole s popisom. Rámik: sivý = normálne, zelený = práve píšem, červený = chyba.
 import { useState } from 'react';
 import { StyleSheet, TextInput, View, type TextInputProps } from 'react-native';
 
@@ -56,6 +55,6 @@ const styles = StyleSheet.create({
     paddingHorizontal: space.inputX,
     paddingVertical: space.md,
     borderRadius: radius.control,
-    outlineWidth: 0, // na webe skryje modrý obrys prehliadača
+    outlineWidth: 0,
   },
 });

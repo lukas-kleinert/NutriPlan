@@ -1,5 +1,3 @@
-// Preklad chýb zo Supabase Auth do slovenčiny podľa kódu chyby.
-
 export function translateAuthError(code: string | undefined) {
   switch (code) {
     case 'invalid_credentials':

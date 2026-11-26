@@ -1,5 +1,3 @@
-// Rozloženie Registrácie a Prihlásenia: vľavo panel so značkou, vpravo formulár.
-// Na úzkej obrazovke (mobil) ľavý panel skryjeme.
 import { Image } from 'expo-image';
 import type { ReactNode } from 'react';
 import { ScrollView, StyleSheet, useWindowDimensions, View } from 'react-native';
@@ -27,14 +25,7 @@ export function AuthLayout({ children }: { children: ReactNode }) {
           </View>
           <Image source={require('@/assets/images/register-food.png')} style={styles.photo} />
           <View style={styles.valueRow}>
-            <Icon name="leaf" size={20} color={colors.primary} />
-            <AppText variant="bodyXs" color="primary">
-              Osobné ciele. Skutočné jedlá. Viac pokoja.
-            </AppText>
           </View>
-          <AppText variant="micro" color="textMuted">
-            © 2026 NutriPlan · Súkromie · Podmienky používania
-          </AppText>
         </View>
       )}
 

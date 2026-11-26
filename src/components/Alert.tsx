@@ -1,4 +1,3 @@
-// Hlásenie podľa Figmy: červené (chyba) alebo zelené (úspech).
 import { StyleSheet, View } from 'react-native';
 
 import { AppText } from '@/components/AppText';

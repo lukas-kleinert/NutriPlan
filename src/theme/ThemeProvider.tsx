@@ -1,5 +1,3 @@
-// Téma aplikácie – svetlý alebo tmavý režim.
-// Farby sa cez Context dostanú do každej obrazovky: const { colors } = useTheme();
 import { DarkTheme, DefaultTheme, ThemeProvider } from 'expo-router';
 import { StatusBar } from 'expo-status-bar';
 import { createContext, useContext, useState, type ReactNode } from 'react';
@@ -9,7 +7,6 @@ import { nutritionColors, palette } from '@/constants/tokens';
 
 export type ThemeMode = 'system' | 'light' | 'dark';
 
-// Všetky farby témy spolu s farbami makroživín (kcal, protein, carbs, fat, fiber)
 type ColorName = keyof (typeof palette)['light'] | keyof (typeof nutritionColors)['light'];
 export type ThemeColors = Record<ColorName, string>;
 
@@ -17,7 +14,7 @@ type Theme = {
   mode: ThemeMode;
   isDark: boolean;
   colors: ThemeColors;
-  setMode: (mode: ThemeMode) => void; // prepínač pridáme neskôr do Profilu
+  setMode: (mode: ThemeMode) => void;
 };
 
 const ThemeContext = createContext<Theme | null>(null);
@@ -30,7 +27,6 @@ export function AppThemeProvider({ children }: { children: ReactNode }) {
   const scheme = isDark ? 'dark' : 'light';
   const colors: ThemeColors = { ...palette[scheme], ...nutritionColors[scheme] };
 
-  // Farby pre navigáciu, aby pri prechode medzi obrazovkami nepreblikla biela
   const baseNavTheme = isDark ? DarkTheme : DefaultTheme;
   const navTheme = {
     ...baseNavTheme,

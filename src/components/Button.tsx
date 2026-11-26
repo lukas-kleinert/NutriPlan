@@ -1,4 +1,3 @@
-// Tlačidlo podľa Figmy: primary (zelené), secondary (biele s rámikom), disabled (sivé).
 import { ActivityIndicator, Pressable, StyleSheet } from 'react-native';
 
 import { AppText } from '@/components/AppText';

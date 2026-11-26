@@ -1,4 +1,3 @@
-// Začiarkavacie pole s textom. Pri chybe sa namiesto textu ukáže chybová správa.
 import { Pressable, StyleSheet, View } from 'react-native';
 
 import { AppText } from '@/components/AppText';

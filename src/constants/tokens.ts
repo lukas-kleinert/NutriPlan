@@ -8,7 +8,7 @@ export const palette = {
     border: '#E2E8DF',
     coffee: '#88674F',
     onPrimary: '#FFFFFF',
-    error: '#B44239', 
+    error: '#B44239',
     errorSurface: '#FFF0EC',
     successSurface: '#EAF1E5',
   },
@@ -20,18 +20,19 @@ export const palette = {
     textMuted: '#ADBCB0',
     border: '#304438',
     coffee: '#88674F',
-    error: '#F08A80', 
-    errorSurface: '#3A211E', 
-    successSurface: '#253D2E', 
+    onPrimary: '#192E26',
+    error: '#F08A80',
+    errorSurface: '#3A211E',
+    successSurface: '#253D2E',
   },
 } as const;
 
 export const radius = {
-  card: 16, 
-  control: 12, 
-  checkbox: 5, 
+  card: 16,
+  control: 12,
+  checkbox: 5,
   photo: 24,
-  pill: 100, 
+  pill: 100,
 } as const;
 
 export const space = {
@@ -43,31 +44,31 @@ export const space = {
   xxl: 32,
   huge: 48,
 
-  alertText: 3, 
-  field: 7, 
+  alertText: 3,
+  field: 7,
   brand: 9,
-  compact: 10, 
-  inputX: 14, 
-  fieldStack: 17, 
+  compact: 10,
+  inputX: 14,
+  fieldStack: 17,
   relaxed: 18,
-  controlX: 20, 
-  form: 26, 
+  controlX: 20,
+  form: 26,
   section: 28,
-  panel: 38, 
+  panel: 38,
   panelPadding: 54,
   formY: 56,
-  formX: 110, 
+  formX: 110,
 } as const;
 
 
 export const size = {
-  button: 46, 
-  input: 48, 
+  button: 46,
+  input: 48,
   brandSymbol: 42,
-  checkbox: 18, 
-  brandPanel: 650, 
-  formMax: 570, 
-  photo: 390, 
+  checkbox: 18,
+  brandPanel: 650,
+  formMax: 570,
+  photo: 390,
 } as const;
 
 
@@ -86,22 +87,20 @@ export const fontFamily = {
 
 
 export const typography = {
-  display: { fontFamily: fontFamily.regular, fontSize: 46, lineHeight: 67 }, 
-  title: { fontFamily: fontFamily.regular, fontSize: 30, lineHeight: 44 }, 
-  heading: { fontFamily: fontFamily.semibold, fontSize: 21, lineHeight: 30 }, 
-  body: { fontFamily: fontFamily.regular, fontSize: 16, lineHeight: 23 }, 
-  bodySmall: { fontFamily: fontFamily.regular, fontSize: 14, lineHeight: 20 }, 
-  label: { fontFamily: fontFamily.medium, fontSize: 13, lineHeight: 19 }, 
-  caption: { fontFamily: fontFamily.regular, fontSize: 12, lineHeight: 17 }, 
-  micro: { fontFamily: fontFamily.regular, fontSize: 11, lineHeight: 16 }, 
-  // čísla na kartách jedál
-  kcal: { fontFamily: fontFamily.semibold, fontSize: 12, lineHeight: 17 }, 
-  macro: { fontFamily: fontFamily.regular, fontSize: 11, lineHeight: 16 }, 
-  // doplnené pri Registrácii (Figma: Registrácia)
-  hero: { fontFamily: fontFamily.semibold, fontSize: 44, lineHeight: 64 }, 
-  formTitle: { fontFamily: fontFamily.regular, fontSize: 34, lineHeight: 49 }, 
-  brand: { fontFamily: fontFamily.bold, fontSize: 26, lineHeight: 38 }, 
-  button: { fontFamily: fontFamily.semibold, fontSize: 14, lineHeight: 20 }, 
-  bodyXs: { fontFamily: fontFamily.regular, fontSize: 13, lineHeight: 19 }, 
-  bodyXsStrong: { fontFamily: fontFamily.semibold, fontSize: 13, lineHeight: 19 }, 
+  display: { fontFamily: fontFamily.regular, fontSize: 46, lineHeight: 67 },
+  title: { fontFamily: fontFamily.regular, fontSize: 30, lineHeight: 44 },
+  heading: { fontFamily: fontFamily.semibold, fontSize: 21, lineHeight: 30 },
+  body: { fontFamily: fontFamily.regular, fontSize: 16, lineHeight: 23 },
+  bodySmall: { fontFamily: fontFamily.regular, fontSize: 14, lineHeight: 20 },
+  label: { fontFamily: fontFamily.medium, fontSize: 13, lineHeight: 19 },
+  caption: { fontFamily: fontFamily.regular, fontSize: 12, lineHeight: 17 },
+  micro: { fontFamily: fontFamily.regular, fontSize: 11, lineHeight: 16 },
+  kcal: { fontFamily: fontFamily.semibold, fontSize: 12, lineHeight: 17 },
+  macro: { fontFamily: fontFamily.regular, fontSize: 11, lineHeight: 16 },
+  hero: { fontFamily: fontFamily.semibold, fontSize: 44, lineHeight: 64 },
+  formTitle: { fontFamily: fontFamily.regular, fontSize: 34, lineHeight: 49 },
+  brand: { fontFamily: fontFamily.bold, fontSize: 26, lineHeight: 38 },
+  button: { fontFamily: fontFamily.semibold, fontSize: 14, lineHeight: 20 },
+  bodyXs: { fontFamily: fontFamily.regular, fontSize: 13, lineHeight: 19 },
+  bodyXsStrong: { fontFamily: fontFamily.semibold, fontSize: 13, lineHeight: 19 },
 } as const;
